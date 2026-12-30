@@ -24,7 +24,7 @@ Postgrey is written for Perl 5.
 
 ## Persistent volumes
 
-- `/var/spool/postfix/postgrey`: greylist triplets - owner 100, group 101, mode 0770
+- `/var/spool/postfix/postgrey`: greylist triplets - owner 100, group nogroup (65533), mode 0770
 
 ## Network ports
 

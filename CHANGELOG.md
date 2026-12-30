@@ -1,5 +1,13 @@
 # taRgrey change log
 
+## 0.3.0
+update to Alpine 3.25 / perl 5.44.0 / Berkeley DB 5.3.28
+build the Perl BerkeleyDB 0.67 binding from CPAN against the current
+Alpine packages instead of using the Alpine 3.15 repositories, and
+fetch, patch and install postgrey 1.37 from its upstream release tag
+in the builder stage (no longer shipped by Alpine); postgrey is now
+installed to /usr/local/bin/postgrey
+
 ## 0.2.14
 update to Alpine 3.25 / openssl 3.5.10
 note that Perl & Berkeley DB are from 3.15 repositories
